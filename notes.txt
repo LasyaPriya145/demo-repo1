@@ -1,0 +1,10 @@
+1) Repositories are also called as collaboration tool
+
+Ex:
+    GitHub
+    GitLab
+    BitBucket
+    SVM
+    CVS
+2) Git is the tool to interact with GitHub
+c:\Users\Saika\OneDrive\Pictures\Screenshots\Screenshot 2026-05-05 122840.png
